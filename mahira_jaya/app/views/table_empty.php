@@ -1,0 +1,1 @@
+<tr><td colspan="<?= (int)($colspan??5) ?>" class="empty">Belum ada data untuk ditampilkan.</td></tr>
